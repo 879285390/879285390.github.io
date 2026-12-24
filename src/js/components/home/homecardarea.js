@@ -1,3 +1,4 @@
+import { profile } from '../../profile';
 import React, { useEffect } from 'react';
 import { useDispatch, useSelector } from 'react-redux';
 import fetchIssuesIfNeeded from '../../actions';
@@ -18,15 +19,7 @@ const demoList = [{
   url: '/demo',
 }];
 
-const aboutList = [{
-  id: 1,
-  title: '2023届应届生',
-  url: '/about',
-}, {
-  id: 2,
-  title: '求工作求工作求工作...',
-  url: '/about',
-}];
+const aboutList = profile.map(title => ({ id: title, title, url: '/about' }));
 
 export default function HomeCardArea() {
   const dispatch = useDispatch();
