@@ -1,5 +1,5 @@
 import React, { useEffect, useState} from 'react';
-import axios from 'axios';
+import loadArticles from '../../blogIssues';
 import HomeCard from './homecard';
 import '../../../css/home/homecardarea.css'
 
@@ -13,24 +13,10 @@ export default function HomeCardArea(){
   })
 
   useEffect(() => {
-    axios.get('https://api.github.com/repos/879285390/879285390.github.io/issues',{
-      params: {
-        creator:'879285390'
-      }
-    })
-    .then((response) => {
-      const data = response.data;
-      const articleList = [];
-      for(let i=0; i<3; i++) {
-        const articleItem = {};
-        //title:issue的标题
-        //number:按照创建issue的顺序累加，被删除的也算在内
-        // console.log(data[i]);
-        articleItem.title=data[i].title;
-        articleItem.id = data[i].number;
-        articleItem.url=`/blog/article/${data[i].number}`;
-        articleList.push(articleItem);
-      }
+    loadArticles().then(data => {
+      const articleList = data.slice(0, 3).map(({ title, number }) => ({
+        title, id: number, url: `/blog/article/${number}`
+      }));
 
       const demoList = [{
         id: 1,

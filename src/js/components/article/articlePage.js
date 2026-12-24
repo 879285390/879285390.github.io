@@ -13,7 +13,7 @@ export default function ArticlePage() {
   const {number} = useParams(); 
   const node = useRef()
   // console.log(number)
-  let issue = {};
+
   const dispatch = useDispatch();
   useEffect(()=>{
     node.current?.scrollIntoView();
@@ -24,14 +24,8 @@ export default function ArticlePage() {
   if(isFetching) {
     return null
   }
-  // console.log(items);
-  for(let item of items){
-    // console.log(item)
-    if(item.number == number) {
-      issue = item
-    }
-  }
-  // console.log(issue)
+  const issue = items.find(item => item.number === Number(number));
+  if (!issue) return <p>未找到可显示的文章。</p>;
     return (
       <div className="article-page"  ref={node}>
         <Row> 

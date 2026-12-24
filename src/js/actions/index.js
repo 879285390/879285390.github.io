@@ -1,30 +1,20 @@
-import axios from 'axios';
+import loadArticles from '../blogIssues';
 import { REQUEST_ISSUES, RECEIVE_ISSUES } from '../constants/actiontype';
 
 const requestIssues = () => ({type: REQUEST_ISSUES});
 const receiveIssues = json => ({ type: RECEIVE_ISSUES, post: json });
 
 function fetchIssues() {
-  // console.log('fetch issue')
-  return (dispatch,getState) => {
-    // console.log('fetch some issue')
-    // 想要调用定义好的同步 action 要通过 dispatch
-    // console.log('requestIssues')
+  return dispatch => {
     dispatch(requestIssues());
-    // console.log(getState());
-    return axios.get('https://api.github.com/repos/879285390/879285390.github.io/issues',{
-      params: {
-        creactor: '879285390'
-      }
-    })
-    .then((response) => {
-      // console.log('receiveIssues')
-      dispatch(receiveIssues(response.data))
-      // console.log(getState())
-    }).catch(e => console.log(e));
+    return loadArticles()
+      .then(articles => dispatch(receiveIssues(articles)))
+      .catch(error => {
+        console.error(error);
+        dispatch(receiveIssues([]));
+      });
   };
 }
-
 
 //  shouldFetchIssues 功能 state 对象为空，或者 state.items没有东西时返回 ture
 function shouldFetchIssues (state) {
