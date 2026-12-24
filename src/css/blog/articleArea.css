@@ -1,33 +1,28 @@
 .article-area {
-  width:98%;
-  background-color:var(--ink);
+  width: 98%;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  overflow: hidden;
 }
 
 .blog-article-banner {
-  width:100%;
-  height:110px;
-  display: flex;
-  flex-direction: column;
+  padding: 24px;
   border-bottom: 1px solid var(--line);
 }
 
 .blog-article-banner h2 {
-  width:100%;
-  height:50px;
-  line-height: 50px;
-  padding-left:20px;
-  margin:0px;
-  font-size:16px;
+  margin-bottom: 6px;
+  font-size: 20px;
+  color: var(--accent);
 }
 
 .blog-article-banner p {
-  width:100%;
-  height:50px;
-  font-size:14px;
-  padding-left:20px;
-  margin:0px;
-  height:50px;
-  line-height: 50px;
+  color: var(--muted);
 }
 
-
+@media (max-width: 767px) {
+  .article-area {
+    width: 100%;
+  }
+}
