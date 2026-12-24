@@ -1,16 +1,11 @@
-import DemoItem from './demoItem'
-import '../../../css/demo/demoList.css'
+import { projects } from '../../projects';
+import DemoItem from './demoItem';
+import '../../../css/demo/demoList.css';
 
-let DemoArr = [];
-for (let i = 0; i < 3; i++) {
-  DemoArr.push(<DemoItem key={i}/>)
+export default function DemoList() {
+  return (
+    <div className="demo-list">
+      {projects.map(project => <DemoItem key={project.id} project={project}/>)}
+    </div>
+  );
 }
-
-
-export default function DemoList(){
-    return (
-      <div className="demo-list">
-        {DemoArr}
-      </div>
-    )
-  }
