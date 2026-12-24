@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目交付"
+  short_description: "处理用户需求、GitHub Issues、CI 和 GitHub Pages 或 ESA Pages 发布"
+  default_prompt: "使用 $project-delivery 根据我的要求处理需求、CI 或部署。修改代码后先询问是否部署，确认后等待我选择 GitHub Pages 或阿里云 ESA Pages。GitHub 路径须选择本机测试或公开生产，公开发布前再确认版本。"
