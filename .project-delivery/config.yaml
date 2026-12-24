@@ -1,0 +1,22 @@
+# 项目级参数。不要在此保存凭证或预览令牌。
+project:
+  name: my_blog
+  repository: 879285390/879285390.github.io
+  main_branch: main
+
+development:
+  install: npm ci
+  start: npm start
+  test: npm test -- --watchAll=false
+  build: npm run build
+  output: build
+
+# 平台由用户每次部署时选择。空值表示尚未配置。
+deployment:
+  github:
+    preview_port: 4187
+    production_url: https://879285390.github.io/
+  esa:
+    project_name: null
+    staging_url: null
+    production_url: null
