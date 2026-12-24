@@ -17,7 +17,7 @@ export default function BlogIndex(){
   },[dispatch])
 
   if(isFetching) {
-    return null;
+    return <p role="status">正在加载文章列表…</p>;
   }
 
   return (

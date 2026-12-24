@@ -1,6 +1,6 @@
 .article-item {
   padding: 30px 20px;
-  border-bottom: 1px solid rgb(0 0 0);
+  border-bottom: 1px solid var(--line);
 }
 
 .article-item a {
@@ -8,11 +8,11 @@
   height:100%;
   display:block;
   text-decoration: none;
-  color:black;
+  color: var(--ink);
 }
 
 .article-item a:hover{
-  color:black;
+  color: var(--accent);
   /* background-color: rgba(0, 0, 0, 0.2); */
 }
 

@@ -11,13 +11,13 @@
   line-height: 50px;
   text-align: center;
   font-size: 1.2rem;
-  border-bottom: 1px solid rgb(0 0 0);
+  border-bottom: 1px solid var(--line);
 }
 
 .demo-item-img {
   width:400px;
   height:300px;
-  border-bottom: 1px solid rgb(0 0 0)
+  border-bottom: 1px solid var(--line)
 }
 
 .demo-item-img img {

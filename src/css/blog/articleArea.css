@@ -1,6 +1,6 @@
 .article-area {
   width:98%;
-  background-color:white;
+  background-color:var(--ink);
 }
 
 .blog-article-banner {
@@ -8,7 +8,7 @@
   height:110px;
   display: flex;
   flex-direction: column;
-  border-bottom: 1px solid rgb(0 0 0);
+  border-bottom: 1px solid var(--line);
 }
 
 .blog-article-banner h2 {

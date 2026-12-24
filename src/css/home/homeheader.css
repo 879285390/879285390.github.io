@@ -3,7 +3,8 @@
   height: 60px;
   display:flex;
   justify-content:flex-start;
-  background-color: rgb(0, 0, 0);
+  background-color: white;
+  border-bottom: 1px solid var(--line);
   line-height: 60px;
 }
 
@@ -16,7 +17,7 @@
 
 .home-header-title a{
   text-decoration: none;
-  color:rgb(255,255,255)
+  color:var(--ink)
 }
 
 .home-header-subtitle {
@@ -24,7 +25,7 @@
   font-size: 16px;
   display:flex;
   align-items: center;
-  color: rgb(157, 157, 157);
+  color: var(--muted);
 }
 
 .home-header-nav {
@@ -46,14 +47,21 @@
   display:block;
   flex-grow: 1;
   text-decoration: none;
-  color:rgb(157, 157, 157);
+  color:var(--muted);
 }
 
 .home-header-nav-item:hover{
-  background-color: rgb(50, 50, 50);
-  border-bottom: 4px solid #13daec;
+  background-color: var(--hover);
+  border-bottom: 4px solid var(--accent);
 }
 
 .home-header-nav-item a:hover{
-  color:rgb(255, 255, 255);
+  color:var(--accent);
+}
+
+
+@media (max-width: 800px) {
+  .home-header-subtitle { display: none; }
+  .home-header { flex-wrap: wrap; height: auto; }
+  .home-header-nav { min-width: 300px; }
 }

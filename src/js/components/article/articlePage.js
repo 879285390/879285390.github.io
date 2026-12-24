@@ -1,7 +1,6 @@
 import React, { useEffect, useRef} from 'react';
-import { useSelector, useDispatch } from 'react-redux';
+import { useSelector } from 'react-redux';
 import { useParams } from "react-router-dom"
-import fetchIssuesIfNeeded from '../../actions/index'
 import ArticleContent from "./ArticleContent"
 import ArticleSider from "./ArticleSider";
 import '../../../css/article/articlepage.css'
@@ -14,16 +13,11 @@ export default function ArticlePage() {
   const node = useRef()
   // console.log(number)
 
-  const dispatch = useDispatch();
-  useEffect(()=>{
+  useEffect(() => {
     node.current?.scrollIntoView();
-    // console.log(node)
-    dispatch(fetchIssuesIfNeeded());
-  },[dispatch])
+  }, [number, isFetching]);
 
-  if(isFetching) {
-    return null
-  }
+  if (isFetching) return <p role="status">正在加载文章…</p>;
   const issue = items.find(item => item.number === Number(number));
   if (!issue) return <p>未找到可显示的文章。</p>;
     return (

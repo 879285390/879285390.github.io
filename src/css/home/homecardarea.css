@@ -1,9 +1,19 @@
 .home-card-area {
-  width:100%;
-  height:500px;
-  background-color: grey;
-  display:flex;
-  align-items:center;
-  justify-content:space-around;
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  padding: 48px 5%;
+  background: var(--canvas);
 }
 
+@media (max-width: 800px) {
+  .home-card-area {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .home-card-area .home-card {
+    width: 100%;
+    min-height: auto;
+  }
+}

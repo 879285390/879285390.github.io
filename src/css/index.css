@@ -1,4 +1,17 @@
 @import '~antd/dist/antd.css';
+:root {
+  --ink: #203044;
+  --muted: #52657a;
+  --accent: #076b75;
+  --canvas: #f5f8fb;
+  --hover: #e6f5f5;
+  --line: #dce5eb;
+}
+
+body {
+  color: var(--ink);
+}
+
 html, body{
   width: 100%;
   margin: 0;
@@ -15,5 +28,5 @@ h2, p, ul{
   /* 最小高度为当前屏幕高度 */
   min-height: calc(100vh);
   width:100%;
-  background-color: rgb(50,50,50);
+  background-color: var(--canvas);
 }

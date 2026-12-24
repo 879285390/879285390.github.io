@@ -4,7 +4,7 @@ import React from 'react';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import {Prism as SyntaxHighlighter} from 'react-syntax-highlighter';
-import {xonokai} from 'react-syntax-highlighter/dist/esm/styles/prism';
+import {materialLight} from 'react-syntax-highlighter/dist/esm/styles/prism';
 //设置高亮的语言
 // import { jsx, javascript, sass, scss } from "react-syntax-highlighter/dist/esm/languages/prism";
 import '../../../css/article/articlecontent.css'
@@ -36,7 +36,7 @@ export default function ArticleContent (props){
             return !inline && match ? (
               <SyntaxHighlighter
                 children={String(children).replace(/\n$/, '')}
-                style={xonokai}
+                style={materialLight}
                 language={match[1]}
                 PreTag="div"
                 {...props}

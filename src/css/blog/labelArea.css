@@ -9,7 +9,7 @@
   text-align: center;
   line-height: 50px;
   font-size:20px;
-  border-bottom: 1px solid rgb(0 0 0);
+  border-bottom: 1px solid var(--line);
 }
 
 .label-list {
@@ -20,14 +20,14 @@
   display:inline-block;
   margin: 5px;
   padding:0 10px;
-  border:1px solid rgb(0 0 0);
+  border:1px solid var(--line);
   border-radius: 5px;
   font-size:16px;
   text-decoration: none;
-  color: black;
+  color: var(--ink);
 }
 
 .label-list a:hover{
-  color:black;
-  background-color: rgba(0,0,0,0.3);
+  color: var(--accent);
+  background-color: var(--hover);
 }

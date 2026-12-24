@@ -9,7 +9,7 @@
   line-height: 50px;
   text-align: center;
   font-size:20px;
-  border-bottom: 1px solid rgb(0 0 0);
+  border-bottom: 1px solid var(--line);
 }
 
 .categoryList ul{
@@ -19,12 +19,12 @@
 li a {
   display:block;
   text-decoration: none;
-  color:black;
+  color: var(--ink);
 }
 
 li a:hover{
-  background-color: rgba(0, 0, 0, 0.3);
-  color:black;
+  background-color: var(--hover);
+  color: var(--ink);
 }
 
 .category-item {

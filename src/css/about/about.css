@@ -43,9 +43,9 @@ hr {
   margin:20px 0px;
   font-size:24px;
   text-align: center;
-  color:black;
+  color: var(--ink);
 }
 
 .main-contain a:hover{
-  color:#13daec;
+  color:var(--accent);
 }

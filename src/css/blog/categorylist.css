@@ -5,12 +5,12 @@
 li a {
   display:block;
   text-decoration: none;
-  color:black;
+  color: var(--ink);
 }
 
 li a:hover{
-  background-color: rgba(0, 0, 0, 0.3);
-  color:black;
+  background-color: var(--hover);
+  color: var(--ink);
 }
 
 .category-item {
