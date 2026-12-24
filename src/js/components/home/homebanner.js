@@ -12,8 +12,7 @@ export default function HomeBanner(){
       <div className="home-banner-desc">
         <h1>林蕴晴</h1>
         <p>一个正在努力的程序员</p>
-        <p>前端/嵌入式工程师</p>
-        <p>研究方向:目标检测与跟踪算法的嵌入式实现</p>
+        <p>前端工程师</p>
         <div className="home-banner-Link">
           <div className="link">
             <a target="_blank" href="https://github.com/879285390" rel="noopener noreferrer">Github</a>
