@@ -1,40 +1,38 @@
 .article-item {
+  padding: 30px 20px;
   border-bottom: 1px solid var(--line);
 }
 
 .article-item a {
-  display: block;
-  padding: 24px;
-  color: var(--ink);
+  width:100%;
+  height:100%;
+  display:block;
   text-decoration: none;
+  color: var(--ink);
 }
 
-.article-item a:hover,
-.article-item a:focus-visible {
-  background: #f4fbfb;
+.article-item a:hover{
   color: var(--accent);
+  /* background-color: rgba(0, 0, 0, 0.2); */
 }
 
 .article-item-title {
-  margin-bottom: 10px;
-  font-size: clamp(18px, 2vw, 23px);
-  line-height: 1.45;
-  font-weight: 600;
-  overflow-wrap: anywhere;
+  height: 50px;
+  font-size: 1.6rem;
 }
 
-.article-item-date,
+.article-item-date {
+  display:inline;
+  height: 30px;
+}
+
 .article-item-label {
-  display: inline-block;
-  margin-right: 14px;
-  color: var(--muted);
-  font-size: 13px;
+  display:inline;
+  height: 30px;
 }
 
 .article-item-desc {
-  margin-top: 10px;
-  color: var(--muted);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
 }
