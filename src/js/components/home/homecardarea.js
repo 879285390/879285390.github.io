@@ -5,19 +5,11 @@ import fetchIssuesIfNeeded from '../../actions';
 import HomeCard from './homecard';
 import '../../../css/home/homecardarea.css';
 
-const demoList = [{
-  id: 1,
-  title: '这是Demo1',
-  url: '/demo',
-}, {
-  id: 2,
-  title: '这是Demo2',
-  url: '/demo',
-}, {
-  id: 3,
-  title: '这是Demo3',
-  url: '/demo',
-}];
+import { projects } from '../../projects';
+
+const demoList = projects.map(({ id, title, description, url }) => ({
+  id, title: `${title} · ${description}`, url, external: true,
+}));
 
 const aboutList = profile.map(title => ({ id: title, title, url: '/about' }));
 

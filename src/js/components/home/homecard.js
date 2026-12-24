@@ -3,12 +3,14 @@ import PropTypes from 'prop-types'
 import '../../../css/home/homecard.css'
 
 export default function HomeCard(props){
-    // console.log(11111)
     const {cardUrl, cardName, cardContent} = props
-    const List = cardContent.map(item => {
-      return (<div className="home-card-item" key={item.id}><Link to={item.url}>{item.title}</Link></div>)
-    })
-    // console.log(List);
+    const List = cardContent.map(item => (
+      <div className="home-card-item" key={item.id}>
+        {item.external
+          ? <a href={item.url}>{item.title}</a>
+          : <Link to={item.url}>{item.title}</Link>}
+      </div>
+    ))
     return (
       <div className="home-card">
         <div className="home-card-title"><Link to={cardUrl}>{cardName}</Link></div>
