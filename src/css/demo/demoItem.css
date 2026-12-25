@@ -1,7 +1,8 @@
 .demo-item {
   width: 100%;
-  max-width: 400px;
-  padding: 32px;
+  max-width: 960px;
+  overflow-wrap: anywhere;
+  padding: clamp(20px, 4vw, 40px);
   background: white;
   color: var(--ink);
   border: 1px solid var(--line);
@@ -19,4 +20,10 @@
 
 .demo-item span {
   color: var(--accent);
+}
+
+.demo-item p {
+  margin: 8px 0 20px;
+  line-height: 1.75;
+  color: var(--muted);
 }
