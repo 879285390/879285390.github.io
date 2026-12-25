@@ -56,14 +56,42 @@
   max-width:100%;
 }
 
-.Welcome{
-  height:50px;
-  width:100%;
-  text-align: center;
-  font-size:1.05rem;
-  line-height: 50px;
-}
 
 pre{
   background-color: rgb(248, 248, 248);
+}
+.article-comments {
+  padding: clamp(16px, 4vw, 40px);
+  overflow-wrap: anywhere;
+}
+
+.article-comments header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.article-comments header a {
+  padding: 8px 16px;
+  border-radius: 8px;
+  color: white;
+  background: var(--accent);
+}
+
+.article-comments article {
+  padding: 16px 0;
+  border-top: 1px solid var(--line);
+}
+
+.article-comments time {
+  margin-left: 12px;
+  color: var(--muted);
+}
+
+.article-comments article p {
+  margin-top: 8px;
+  white-space: pre-wrap;
 }

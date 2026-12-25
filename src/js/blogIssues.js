@@ -19,3 +19,14 @@ export default async function loadArticles() {
     if (data.length < 100) return articles;
   }
 }
+
+export async function loadComments(number) {
+  const comments = [];
+  for (let page = 1; ; page++) {
+    const { data } = await axios.get(`${endpoint}/${number}/comments`, {
+      params: { per_page: 100, page }
+    });
+    comments.push(...data);
+    if (data.length < 100) return comments;
+  }
+}
