@@ -1,5 +1,4 @@
 import React from 'react';
-import ArticleComments from "./ArticleComments";
 // import PropTypes from 'prop-types';
 // import {marked} from 'marked';
 import ReactMarkdown from 'react-markdown';
@@ -52,7 +51,6 @@ export default function ArticleContent (props){
       />
        {/* <ReactMarkdown children={issue.body} remarkPlugins={[remarkGfm]} className="md_html"/> */}
       </div>
-      <ArticleComments key={issue.number} issue={issue}/>
     </div>
   )
 }
